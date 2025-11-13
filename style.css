@@ -1,0 +1,186 @@
+/* ===== General Page Setup ===== */
+body {
+    background: #f7f7f7;
+    font-family: 'Playfair Display', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    margin: 0;
+}
+
+/* ===== Newspaper Layout ===== */
+.newspaper {
+    background: white;
+    width: 90%;
+    max-width: 850px;
+    padding: 40px 50px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.title {
+    font-family: 'Old English Text MT', 'Playfair Display', serif;
+    font-size: 48px;
+    text-align: center;
+    margin: 0;
+}
+
+.meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    margin: 5px 0 10px;
+    flex-wrap: wrap;
+    text-align: center;
+    gap: 10px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid black;
+    margin: 10px 0;
+}
+
+.headline {
+    font-size: 40px;
+    text-align: center;
+    margin: 20px 0 0;
+    font-weight: 700;
+}
+
+.subheadline {
+    font-family: 'Great Vibes', cursive;
+    text-align: center;
+    font-size: 30px;
+    margin: 0;
+}
+
+/* ===== Content Section ===== */
+.content {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.left,
+.right {
+    width: 48%;
+    box-sizing: border-box;
+}
+
+img {
+    width: 100%;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+.caption {
+    font-style: italic;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.para {
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+h4 {
+    font-size: 22px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+/* ===== Footer ===== */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* ===== Responsive Design ===== */
+
+/* Tablets and below */
+@media (max-width: 768px) {
+    .newspaper {
+        padding: 25px 20px;
+    }
+
+    .title {
+        font-size: 36px;
+    }
+
+    .headline {
+        font-size: 30px;
+    }
+
+    .subheadline {
+        font-size: 24px;
+    }
+
+    /* ✅ Reverse order on mobile so text appears before image */
+    .content {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+    }
+
+    .para {
+        font-size: 15px;
+    }
+
+    .meta {
+        flex-direction: column;
+        font-size: 14px;
+    }
+}
+
+/* Phones and smaller devices */
+@media (max-width: 480px) {
+    body {
+        padding: 20px;
+    }
+
+    .newspaper {
+        padding: 20px;
+    }
+
+    .title {
+        font-size: 30px;
+    }
+
+    .headline {
+        font-size: 26px;
+    }
+
+    .subheadline {
+        font-size: 20px;
+    }
+
+    .para {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+
+    img {
+        border-radius: 3px;
+    }
+}
